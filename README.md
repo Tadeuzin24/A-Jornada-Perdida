@@ -81,19 +81,19 @@ O executável para Windows também é disponibilizado como parte da entrega do p
 ## Screenshots
 
 ### Level 1
-![Level 1](Screenshots/level1.png)
+![Level 1](Screenshots/Level1.png)
 
 ### Level 2
-![Level 2](Screenshots/level2.png)
+![Level 2](Screenshots/Level2.png)
 
 ### Level 3
-![Level 3](Screenshots/level3.png)
+![Level 3](Screenshots/Level3.png)
 
 ### Tela de vitória
-![Victory](Screenshots/victory.png)
+![Victory](Screenshots/Victory.png)
 
 ### Game Over
-![Game Over](Screenshots/gameover.png)
+![Game Over](Screenshots/GameOver.png)
 
 ## Créditos
 

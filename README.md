@@ -10,11 +10,11 @@ O jogo apresenta dificuldade progressiva, mecânicas de movimentação, escalada
 
 ## Fases
 
-- **Level 1 – Floresta:** fase inicial para apresentar as mecânicas de movimentação, salto, escalada e coleta.
-- **Level 2 – Caverna:** introduz mais obstáculos e desafios, aumentando a dificuldade.
-- **Level 3 – Castelo:** fase final, com maior quantidade de obstáculos e desafios.
+- **Level 1 – Fase inicial:** apresenta as mecânicas básicas de movimentação, corrida, salto, escalada e coleta de moedas.
+- **Level 2 – Fase intermediária:** adiciona novos obstáculos e coletáveis, aumentando a dificuldade do percurso.
+- **Level 3 – Fase final:** apresenta uma quantidade maior de obstáculos e desafios, exigindo que o jogador utilize as habilidades desenvolvidas nas fases anteriores.
 
-Ao concluir a terceira fase, o jogador chega à tela de vitória.
+Ao concluir a terceira fase e alcançar a porta de saída, o jogador é direcionado para a tela de vitória.
 
 ## Mecânicas implementadas
 
